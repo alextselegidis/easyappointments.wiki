@@ -1,4 +1,3 @@
-#Installation Guide
 > This page will guide you through the installation and configuration of Easy!Appointments.
 
 ### Introduction
