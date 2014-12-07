@@ -1,4 +1,3 @@
-# Manage Translations
 > This page will guide you through the management of Easy!Appointments translations.
 
 ### Introduction 
