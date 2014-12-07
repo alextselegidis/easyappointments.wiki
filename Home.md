@@ -3,4 +3,7 @@ Take your time and read the wiki pages provided here. They will be very helpful 
 
 #### Topics
 1. [Installation Guide](https://github.com/alextselegidis/easyappointments/wiki/Installation-Guide)
+2. [Update Guide](https://github.com/alextselegidis/easyappointments/wiki/Update-Guide)
+3. [Manage Translations](https://github.com/alextselegidis/easyappointments/wiki/Manage-Translations)
+4. [Get Involved](https://github.com/alextselegidis/easyappointments/wiki/Get-Involved!)
 
