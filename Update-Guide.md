@@ -1,4 +1,3 @@
-# Update Guide
 > This page will guide you through the update procedure.
 
 This page will guide you through the update procedure of your Easy!Appointments installation. You will need to follow the steps below precisely in order to have successful results.
