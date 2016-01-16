@@ -1,3 +1,5 @@
+![Update Guide](https://db.tt/DkoaGaFu)
+
 This page will guide you through the update procedure of your Easy!Appointments installation. You will need to follow the steps below in order to have successful results.
 
   1. **Backup** your files and database! This number one rule is very important for all computer systems and tools. If something breaks in your installation you might have a hard time to restore it without a backup.
