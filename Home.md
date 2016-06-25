@@ -6,5 +6,5 @@ Take your time and read the wiki pages provided here. They provide useful inform
 2. [Update Guide](https://github.com/alextselegidis/easyappointments/wiki/Update-Guide)
 3. [Manage Translations](https://github.com/alextselegidis/easyappointments/wiki/Manage-Translations)
 4. [Google Calendar Sync](https://github.com/alextselegidis/easyappointments/wiki/Google-Calendar-Sync)
-5. [Get Involved](https://github.com/alextselegidis/easyappointments/wiki/Get-Involved!)
+5. [Get Involved!](https://github.com/alextselegidis/easyappointments/wiki/Get-Involved!)
 
